@@ -14,13 +14,9 @@ This repository brings together selected website projects from my portfolio and 
 
 ### ArchTech — Corporate website
 
-![ArchTech portfolio artwork](projects/archtech.md)
-
 [Project overview](projects/archtech.md) · [Website](https://archtech.ae/)
 
 ### Educentive — Education and LMS website
-
-![Educentive portfolio artwork](projects/educentive.md)
 
 [Project overview](projects/educentive.md) · [Website](https://educentive.uk/)
 
@@ -42,7 +38,7 @@ This repository brings together selected website projects from my portfolio and 
 | EBI Technology | Website project | [Overview](projects/ebi-technology.md) | [Visit website](https://ebitechnology.com/) |
 | Maison Link | Website project | [Overview](projects/maison-link.md) | [Visit website](https://maison-link.com/) |
 | UK & Co | Website project | [Overview](projects/uk-and-co.md) | [Visit website](https://ukandco.pk/) |
-| Cyan Clothing | Website project | [Overview](projects/cyan-clothing.md) | [Visit website](https://cyanclothing.co.uk/) |
+| Cyan Clothing | Shopify store | [Overview](projects/cyan-clothing.md) | [Visit website](https://cyanclothing.co.uk/) |
 | Style Look Online | Shopify store | [Overview](projects/style-look-online.md) | [Visit website](https://stylelookonline.com/) |
 
 ## Technical expertise
