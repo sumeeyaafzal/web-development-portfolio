@@ -14,13 +14,13 @@ This repository brings together selected website projects from my portfolio and 
 
 ### ArchTech — Corporate website
 
-[![ArchTech portfolio artwork](assets/archtech-showcase.jpg)](projects/archtech.md)
+![ArchTech portfolio artwork](projects/archtech.md)
 
 [Project overview](projects/archtech.md) · [Website](https://archtech.ae/)
 
 ### Educentive — Education and LMS website
 
-[![Educentive portfolio artwork](assets/educentive-showcase.jpg)](projects/educentive.md)
+![Educentive portfolio artwork](projects/educentive.md)
 
 [Project overview](projects/educentive.md) · [Website](https://educentive.uk/)
 
