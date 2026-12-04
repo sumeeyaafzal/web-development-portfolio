@@ -7,4 +7,4 @@
 
 Shopify website project.
 
-[Back to portfolio](../README.md)
+[Back to portfolio](README.md)

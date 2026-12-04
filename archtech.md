@@ -9,8 +9,8 @@ Corporate consultancy website with service, company, team and blog pages represe
 
 ## Visual showcase
 
-![ArchTech portfolio artwork](../assets/archtech-showcase.jpg)
+![ArchTech portfolio artwork](archtech-showcase.jpg)
 
 *Illustrative portfolio artwork; not an independent capture of the current live site.*
 
-[Back to portfolio](../README.md)
+[Back to portfolio](README.md)

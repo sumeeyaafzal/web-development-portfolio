@@ -9,8 +9,8 @@ The portfolio artwork presents a homepage, course catalog and course details for
 
 ## Visual showcase
 
-![Educentive portfolio artwork](../assets/educentive-showcase.jpg)
+![Educentive portfolio artwork](educentive-showcase.jpg)
 
 *Illustrative portfolio artwork; not an independent capture of the current live site.*
 
-[Back to portfolio](../README.md)
+[Back to portfolio](README.md)

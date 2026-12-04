@@ -14,32 +14,32 @@ This repository brings together selected website projects from my portfolio and 
 
 ### ArchTech — Corporate website
 
-[Project overview](projects/archtech.md) · [Website](https://archtech.ae/)
+[Project overview](archtech.md) · [Website](https://archtech.ae/)
 
 ### Educentive — Education and LMS website
 
-[Project overview](projects/educentive.md) · [Website](https://educentive.uk/)
+[Project overview](educentive.md) · [Website](https://educentive.uk/)
 
 ### Style Look Online — Shopify store
 
-[Project overview](projects/style-look-online.md) · [Website](https://stylelookonline.com/)
+[Project overview](style-look-online.md) · [Website](https://stylelookonline.com/)
 
 ## Project directory
 
 | Project | Category | Documentation | Website |
 | --- | --- | --- | --- |
-| ArchTech | Corporate website | [Overview](projects/archtech.md) | [Visit website](https://archtech.ae/) |
-| EMW Aviation | Website project | [Overview](projects/emw-aviation.md) | [Visit website](https://emwaviation.aero/) |
-| Educentive | Education / LMS | [Overview](projects/educentive.md) | [Visit website](https://educentive.uk/) |
-| Exotic Shades | Website project | [Overview](projects/exotic-shades.md) | [Visit website](https://exoticshades.co/) |
-| Think Forex Brokers | Website project | [Overview](projects/think-forex-brokers.md) | [Visit website](https://thinkforexbrokers.com/) |
-| BizHub | Website project | [Overview](projects/bizhub.md) | [Visit website](https://bizhub.ae/) |
-| Bowleys | Website project | [Overview](projects/bowleys.md) | [Visit website](https://bowleys.co.uk/) |
-| EBI Technology | Website project | [Overview](projects/ebi-technology.md) | [Visit website](https://ebitechnology.com/) |
-| Maison Link | Website project | [Overview](projects/maison-link.md) | [Visit website](https://maison-link.com/) |
-| UK & Co | Website project | [Overview](projects/uk-and-co.md) | [Visit website](https://ukandco.pk/) |
-| Cyan Clothing | Shopify store | [Overview](projects/cyan-clothing.md) | [Visit website](https://cyanclothing.co.uk/) |
-| Style Look Online | Shopify store | [Overview](projects/style-look-online.md) | [Visit website](https://stylelookonline.com/) |
+| ArchTech | Corporate website | [Overview](archtech.md) | [Visit website](https://archtech.ae/) |
+| EMW Aviation | Website project | [Overview](emw-aviation.md) | [Visit website](https://www.emwaviation.aero/) |
+| Educentive | Education / LMS | [Overview](educentive.md) | [Visit website](https://educentive.uk/) |
+| Exotic Shades | Website project | [Overview](exotic-shades.md) | [Visit website](https://exoticshades.co/) |
+| Think Forex Brokers | Website project | [Overview](think-forex-brokers.md) | [Visit website](https://thinkforexbrokers.com/) |
+| BizHub | Website project | [Overview](bizhub.md) | [Visit website](https://bizhub.ae/) |
+| Bowleys | Website project | [Overview](bowleys.md) | [Visit website](https://bowleys.co.uk/) |
+| EBI Technology | Website project | [Overview](ebi-technology.md) | [Visit website](https://ebitechnology.com/) |
+| Maison Link | Website project | [Overview](maison-link.md) | [Visit website](https://maison-link.com/) |
+| UK & Co | Website project | [Overview](uk-and-co.md) | [Visit website](https://ukandco.pk/) |
+| Cyan Clothing | Shopify store | [Overview](cyan-clothing.md) | [Visit website](https://cyanclothing.co.uk/) |
+| Style Look Online | Shopify store | [Overview](style-look-online.md) | [Visit website](https://stylelookonline.com/) |
 
 ## Technical expertise
 
